@@ -3,7 +3,7 @@
 
 # Agent Orchestrator
 
-**The orchestration layer for parallel AI coding agents**
+**The orchestration layer for parallel AI coding agents — rewritten by WORKER B**
 
 [![Stars](https://img.shields.io/github/stars/AgentWrapper/agent-orchestrator)](https://github.com/AgentWrapper/agent-orchestrator/stargazers)
 [![Contributors](https://img.shields.io/github/contributors/AgentWrapper/agent-orchestrator)](https://github.com/AgentWrapper/agent-orchestrator/graphs/contributors)
